@@ -17,8 +17,8 @@ Next.js 16, React 19, TypeScript, Tailwind CSS, Recharts
 ## Getting started
 
 ```bash
-git clone https://github.com/kunal-shetty/Finance-Management-App.git
-cd Finance-Management-App
+git clone https://github.com/kunal-shetty/finance-tracker.git
+cd finance-tracker
 npm install
 npm run dev
 ```
